@@ -85,7 +85,9 @@ Trained on public data only, results on my recordings were all-or-nothing per le
 - **Fist letters that differ only by thumb placement:** M, N and T were misread as E or A. The thumb is partly hidden, so its landmarks are the noisiest.
 - **Letters defined by hand orientation:** G, P and Q are sensitive to camera-angle differences between datasets.
 - **Subtle finger differences:** U was read as V (finger spacing), F as B, C as D and D as L.
+ 
 ![Confusion matrix of the final model](reports/confusion_matrix.png)
+
 **After adding my own data and hand-shape features** (final model, leave-one-round-out), 20 of 24 letters reach ≥92%, including M, N and T, which previously failed completely. The remaining errors are concentrated in one family:
 - **U / V / R** (U: 50% correct, confused with R and V; V: 67%, confused with U). All three raise the index and middle fingers and differ only by spacing or crossing, which shows up as small changes in fingertip landmarks.
 - **P → K** (67%). The same handshape as K, pointed downward; orientation remains the weak spot.
