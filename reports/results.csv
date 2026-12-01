@@ -1,0 +1,28 @@
+part,name,test set,accuracy,macro_f1
+models,knn (baseline),public test,0.9305,0.9273
+models,knn (baseline),you (unseen signer),0.3583,0.2458
+models,knn (baseline),you (leave-one-round-out),0.7979,0.7904
+models,logistic regression,public test,0.9415,0.938
+models,logistic regression,you (unseen signer),0.5299,0.4546
+models,logistic regression,you (leave-one-round-out),0.912,0.9088
+models,random forest,public test,0.9389,0.9368
+models,random forest,you (unseen signer),0.4242,0.3152
+models,random forest,you (leave-one-round-out),0.8031,0.7974
+models,mlp,public test,0.9565,0.9551
+models,mlp,you (unseen signer),0.5008,0.4176
+models,mlp,you (leave-one-round-out),0.9011,0.8936
+ablation,baseline,public test,0.9415,0.938
+ablation,baseline,you (unseen signer),0.5299,0.4546
+ablation,baseline,you (leave-one-round-out),0.912,0.9088
+ablation,+ mirror,public test,0.9389,0.9351
+ablation,+ mirror,you (unseen signer),0.5513,0.4719
+ablation,+ mirror,you (leave-one-round-out),0.9113,0.9058
+ablation,+ small rotation,public test,0.9474,0.9435
+ablation,+ small rotation,you (unseen signer),0.5472,0.4697
+ablation,+ small rotation,you (leave-one-round-out),0.9083,0.9041
+ablation,- depth (z),public test,0.9415,0.9391
+ablation,- depth (z),you (unseen signer),0.5334,0.4692
+ablation,- depth (z),you (leave-one-round-out),0.8938,0.8885
+ablation,+ hand-shape features,public test,0.9584,0.9556
+ablation,+ hand-shape features,you (unseen signer),0.5215,0.4597
+ablation,+ hand-shape features,you (leave-one-round-out),0.9331,0.9311
